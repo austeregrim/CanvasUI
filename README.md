@@ -2,6 +2,16 @@
 
 A native Android (Jetpack Compose) layered painting and ComfyUI AI studio inspired by **Krita AI Diffusion**. Licensed under the GNU General Public License v3.0 — see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
 
+## Screenshots
+
+| Landscape Workspace (AI Studio) |
+| :---: |
+| ![CanvasUI Landscape Workspace](docs/screenshots/workspace-landscape.png) |
+
+| Portrait Workspace (Layers) | Styles & Downloads |
+| :---: | :---: |
+| ![CanvasUI Portrait Workspace with Layers](docs/screenshots/workspace-portrait.png) | ![CanvasUI Styles and Downloads](docs/screenshots/styles-downloads.png) |
+
 ## Features
 
 - **Layered Canvas**: Multi-layer stack with visibility, opacity, merge down, undo/redo, and pressure-sensitive stylus support with palm rejection.
